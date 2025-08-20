@@ -1,0 +1,3 @@
+XTS出自IEEE 1619，为了避免法律问题，作者不会附上XTS的具体算法，如需了解XTS具体算法，请上IEEE官网自行查阅1619号文献。
+
+IEEE官网地址：https://ieeexplore.ieee.org/search/advanced/citation
